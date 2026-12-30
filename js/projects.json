@@ -1,83 +1,14 @@
 [
-  {
-    "id": 1,
-    "title": "Personal Portfolio",
-    "description": "A responsive personal portfolio website built with HTML to showcase projects and skills, hosted on GitHub Pages.",
-    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80",
-    "category": "web",
-    "liveLink": "https://al-chris.github.io",
-    "codeLink": "https://github.com/al-chris/al-chris.github.io"
-  },
-  {
-    "id": 2,
-    "title": "WhatsApp Dashboard Web",
-    "description": "A client-side only web application for analyzing and visualizing WhatsApp chat exports.",
-    "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80",
-    "category": "web",
-    "liveLink": "https://al-chris.me/whatsapp-dashboard-web/",
-    "codeLink": "https://github.com/al-chris/whatsapp-dashboard-web"
-  },
-  {
-    "id": 3,
-    "title": "Test Auth",
-    "description": "Facebook login integration with Flask - a web application demonstrating social media authentication workflows.",
-    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80",
-    "category": "web",
-    "liveLink": "",
-    "codeLink": "https://github.com/al-chris/test_auth"
-  },
-  {
-    "id": 4,
-    "title": "PingApp",
-    "description": "A simple app to keep render server awake - Python application built with Kivy for Android to maintain server uptime.",
-    "image": "https://images.unsplash.com/photo-1559028012-481c04fa702d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80",
-    "category": "mobile",
-    "liveLink": "",
-    "codeLink": "https://github.com/al-chris/pingapp"
-  },
-  {
-    "id": 5,
-    "title": "ID Code",
-    "description": "FastAPI application with SQLAlchemy and Celery for distributed task processing and database management.",
-    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80",
-    "category": "web",
-    "liveLink": "https://idcode.ng",
-    "codeLink": "https://github.com/al-chris/id-code"
-  },
-  {
-    "id": 6,
-    "title": "PIPELINE",
-    "description": "Image annotation service leveraging FastAPI and Celery for background task processing with vision-language models via Ollama.",
-    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80",
-    "category": "ai",
-    "liveLink": "",
-    "codeLink": "https://github.com/al-chris/PIPELINE"
-  },
-  {
-    "id": 7,
-    "title": "SentinelNet",
-    "description": "Lightweight, scalable security camera platform connecting multiple IP cameras with FastAPI and OpenCV for video streaming and motion detection.",
-    "image": "https://images.unsplash.com/photo-1557804506-669a67965ba0?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80",
-    "category": "iot",
-    "liveLink": "",
-    "codeLink": "https://github.com/al-chris/SentinelNet"
-  },
-  {
-    "id": 8,
-    "title": "LangGraph Agent",
-    "description": "Python implementation of an intelligent agent using LangGraph for complex reasoning and task automation.",
-    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80",
-    "category": "ai",
-    "liveLink": "",
-    "codeLink": "https://github.com/al-chris/LangGraphAgent"
-  },
-  {
-    "id": 9,
-    "title": "MicrogridSim",
-    "description": "MATLAB project for simulating and optimizing hybrid microgrid operations with PV solar, wind turbines, battery storage, and diesel generators.",
-    "image": "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2072&q=80",
-    "category": "simulation",
-    "liveLink": "",
-    "codeLink": "https://github.com/al-chris/MicrogridSim"
-  }
+  { "title": "MicrogridSim", "category": "simulation", "stack": "MATLAB, LSTM, PSO", "description": "Simulates and optimises hybrid microgrids with PV solar, wind turbines, battery storage and diesel generators. Forecasts load and weather, then searches for the best dispatch with Cuckoo Search and Particle Swarm Optimisation.", "code": "https://github.com/al-chris/MicrogridSim" },
+  { "title": "PIPELINE", "category": "ai", "stack": "FastAPI, Celery, Ollama", "description": "An image annotation service. Uploads go through a Celery queue, a vision-language model running on Ollama annotates them, and the results arrive by email.", "code": "https://github.com/al-chris/PIPELINE" },
+  { "title": "KNEAD", "category": "ai", "stack": "Python, Jupyter, Blender", "description": "Builds a rigged person from photos, dresses the model from reference images, then animates it from a video. The result is one GLB file, ready for Blender.", "code": "https://github.com/al-chris/KNEAD" },
+  { "title": "SentinelNet", "category": "hardware", "stack": "FastAPI, OpenCV, ESP32-CAM", "description": "A lightweight security camera platform. Connects multiple IP cameras over Ethernet or Wi-Fi to one server for streaming, frame processing and motion detection.", "code": "https://github.com/al-chris/SentinelNet" },
+  { "title": "OrbCam", "category": "mobile", "stack": "Kotlin, Android", "description": "Captures photo spheres on a phone. Each photo takes itself once you hold still on the target, and all processing runs on the device with no network permission or account.", "code": "https://github.com/al-chris/OrbCam" },
+  { "title": "WhatsApp Dashboard", "category": "web", "stack": "JavaScript, Chart.js", "description": "Analyses and visualises WhatsApp chat exports entirely in the browser, so the conversation never leaves your device.", "live": "https://al-chris.me/whatsapp-dashboard-web/", "code": "https://github.com/al-chris/whatsapp-dashboard-web" },
+  { "title": "Smart Room Controller", "category": "hardware", "stack": "C++, ESP32, Firebase", "description": "Switches a room's light and fan using a 24 GHz mmWave presence radar and a climate sensor, mirrored to a Firebase database you can control it from.", "code": "https://github.com/al-chris/esp32_smart_room_controller" },
+  { "title": "LangGraph Agent", "category": "ai", "stack": "Python, LangGraph", "description": "An agent built on LangGraph for complex reasoning and task automation.", "code": "https://github.com/al-chris/LangGraphAgent" },
+  { "title": "ID Code", "category": "web", "stack": "FastAPI, SQLAlchemy, Celery", "description": "A FastAPI application with distributed task processing and database management.", "live": "https://idcode.ng" },
+  { "title": "PID Game", "category": "simulation", "stack": "JavaScript", "description": "A game for learning PID controllers by tuning them, with car cruise control and a drone.", "live": "https://al-chris.me/pid-game/", "code": "https://github.com/al-chris/pid-game" },
+  { "title": "PingApp", "category": "mobile", "stack": "Python, Kivy, Android", "description": "A small Android app that keeps a Render server awake with scheduled pings.", "code": "https://github.com/al-chris/pingapp" },
+  { "title": "Test Auth", "category": "web", "stack": "Flask", "description": "Facebook login with Flask, demonstrating a social authentication workflow.", "code": "https://github.com/al-chris/test_auth" }
 ]
