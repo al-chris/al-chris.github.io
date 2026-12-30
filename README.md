@@ -1,72 +1,34 @@
-# Al-Chris Developer Portfolio
+# Al-Chris portfolio
 
-A dynamic, responsive personal portfolio website built with HTML, CSS, and JavaScript.
+A type-led portfolio, built with plain HTML, CSS and JavaScript. No build step.
 
-## Directory Structure
+## Structure
 
 ```
-al-chris.github.io/
-├── index.html              # Main HTML file
-├── css/
-│   └── styles.css          # Main stylesheet
-├── js/
-│   ├── script.js           # Main JavaScript file
-│   └── projects.json       # Projects data
-├── images/                 # Directory for your images
-│   └── ...                 # Add your profile picture and project images here
-├── cv.pdf                  # Your resume/CV file
-└── README.md               # This file
+index.html            Page markup and text
+design-system.html    Live reference for colour, type, space, motion and components
+css/tokens.css        Design tokens: every colour, size and duration
+css/styles.css        Layout and components, built only from the tokens
+js/script.js          Skills data, project list, scroll and type animation
+js/projects.json      Project data
+js/vendor/            GSAP 3.15.1 (with ScrollTrigger and SplitText) and Lenis 1.3.29
+images/rig/           64 frames of the ball-on-plate rig, rendered from al-chris/Ball_Balance
 ```
 
-## Setup Instructions
+Preview through a server (`python -m http.server`); opening the file directly blocks the project data.
 
-1. Create the directory structure as shown above
-2. Add your own profile picture to the `images` directory
-3. Upload your CV/resume as `cv.pdf`
-4. Customize the personal information and project details
-5. Deploy to GitHub Pages
+## Editing
 
-## Customization
+- **Projects:** add an entry to `js/projects.json` with `title`, `category` (`ai`, `hardware`, `simulation`,
+  `web` or `mobile`), `stack`, `description`, and `live` and/or `code` links. Filters and counts update themselves.
+- **Skills:** edit `SKILLS` at the top of `js/script.js`. Font weight follows the number.
+- **Colours:** change them in `css/tokens.css`. A section picks its tone with `data-to` in `index.html`.
 
-### Personal Information
-- Update your name, profession, and bio in the HTML file
-- Replace social media links with your own profiles
-- Update contact information with your details
-
-### Projects
-- Edit the `js/projects.json` file to add your own projects
-- Add project images to the `images` directory
-- Update links to your actual project repositories and demos
-
-### Styling
-- Modify the colors in the CSS `:root` variables to match your branding
-- Update images and icons as needed
-
-## Technologies Used
-
-- HTML5
-- CSS3 (with flexbox and grid layouts)
-- JavaScript (ES6+)
-- Font Awesome for icons
-- Google Fonts
-
-## Features
-
-- Mobile-responsive design
-- Dynamic project filtering
-- Animated typing effect
-- Smooth scrolling
-- Form validation
-- Dynamic content loading
+Visitors who prefer reduced motion get a static version of the whole page.
 
 ## Deployment
 
-This website is designed to be hosted on GitHub Pages:
-
-1. Push your code to your GitHub repository
-2. Go to repository settings
-3. Under "GitHub Pages", select the main branch as the source
-4. Your site will be published at `https://al-chris.github.io/`
+GitHub Pages serves the `main` branch. The custom domain is set in `CNAME`.
 
 ## License
 
